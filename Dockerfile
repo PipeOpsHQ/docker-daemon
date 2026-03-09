@@ -1,6 +1,6 @@
 FROM docker/buildx-bin:v0.12 as buildx
 
-FROM docker:24-dind
+FROM docker:24.0.9-cli-alpine3.19
 
 RUN apk add bash pigz sysstat procps lsof
 
